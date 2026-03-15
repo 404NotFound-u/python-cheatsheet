@@ -3588,3 +3588,4 @@ Index
 * **Click on the title's `'🔗'` to get a link to its section.**
 ## New Section A
 ## New Section B
+## New Section C
